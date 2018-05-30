@@ -1,1 +1,1 @@
-Welcome to the H21IdeConfig wiki!
+* [Документация по правилам](/)
